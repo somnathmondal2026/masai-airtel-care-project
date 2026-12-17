@@ -1,4 +1,3 @@
-
 DROP TABLE IF EXISTS monthly_usage;
 DROP TABLE IF EXISTS tickets;
 DROP TABLE IF EXISTS subscribers;
